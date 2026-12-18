@@ -1,3 +1,9 @@
+<p align="center"><img src="docs/site/logo.svg" width="90" alt="Spring AI · Retrieval-Augmented Chat project mark"></p>
+
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/Spring-AI-Ollama-Chat-RAG-API/">Open the live project page →</a></strong></p>
+
+<p align="center"><img src="docs/site/preview.gif" width="800" alt="Recorded browser companion preview for Spring AI · Retrieval-Augmented Chat; no backend execution is implied"></p>
+
 # Spring AI - Ollama Chat with Retrieval Augmented Generation (RAG)
 The bare minimum setup required to chat with your locally running Ollama AI models using Retrieval-Augmented Generation (RAG). Any file you provide containing private or domain-specific knowledge is stored in the ChromaDB vector store, and the Large Language Model leverages that context to generate responses. This is particularly useful when you need to ask about the details of a contract or request a summary of a report. At present, the project supports .txt files, but it can be easily extended to handle other formats such as PDF, CSV, Excel, and Word documents.
 
@@ -50,3 +56,7 @@ and finally
 
 ## Developer details
 - Brian Lukonsolo
+
+## 🌐 GitHub Pages
+
+The [live project page](https://brianlukonsolo.github.io/Spring-AI-Ollama-Chat-RAG-API/) publishes from **`main` → `/docs`**. Its browser companion is static; use the original application instructions for backend, model, database or compiler execution. Edit `docs/index.html` and `docs/site/` to update the site. The project logo and GIF above preview the browser page.
